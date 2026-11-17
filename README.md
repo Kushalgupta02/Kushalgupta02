@@ -5,7 +5,7 @@
 
 ### 👨‍🎓 About Me
 
-- 🎓 I’m currently in my **3rd year** of **B.Tech CSE (AIML)** at **UPES, Dehradun**
+- 🎓 I’m currently in my **Final year** of **B.Tech CSE (AIML)** at **UPES, Dehradun**
 - 🤖 I’m deeply interested in **Machine Learning, Deep Learning and Neural Networks**
 - 💻 I have experience in **C, Java, Python, HTML, CSS and ML**
 - 🏏 My hobbies: playing **cricket**, **volleyball** and listening to music
