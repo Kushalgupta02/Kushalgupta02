@@ -1040,9 +1040,27 @@ function buildReadme(config) {
 }
 
 async function main() {
+  const onlyArg = process.argv.find((a) => a.startsWith("--only="));
+  const onlyCard = onlyArg ? onlyArg.slice("--only=".length).trim() : null;
   const config = JSON.parse(await fs.readFile(CONFIG_PATH, "utf8"));
   const avatarAbs = path.join(ROOT, config.avatarPath);
   const portraitMatrix = await buildPortraitMatrix(avatarAbs);
+
+  await fs.mkdir(CARDS_DIR, { recursive: true });
+
+  if (onlyCard === "header") {
+    const jobs = [];
+    for (const mode of ["dark", "light"]) {
+      jobs.push(["header", mode, await renderHeaderCard(config, portraitMatrix, mode)]);
+    }
+    await Promise.all(
+      jobs.map(([name, mode, svg]) =>
+        fs.writeFile(path.join(CARDS_DIR, `${name}-${mode}.svg`), svg, "utf8")
+      )
+    );
+    console.log(`Updated ${jobs.length} header SVG cards in profile/cards/`);
+    return;
+  }
 
   let data;
   try {
@@ -1053,8 +1071,6 @@ async function main() {
     data = buildSampleData(config);
     console.log("profile/data/github.json not found; rendering with clearly labeled Sample data");
   }
-
-  await fs.mkdir(CARDS_DIR, { recursive: true });
 
   const jobs = [];
   for (const mode of ["dark", "light"]) {
