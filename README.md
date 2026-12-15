@@ -1,53 +1,19 @@
-<h1 align="center">Hi 👋, I'm Kushal Gupta</h1>
-<h3 align="center">B.Tech CSE (AIML) @ UPES Dehradun | Machine Learning Enthusiast</h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-dark.svg" alt="KUSHAL — Software Engineer · Backend, Full-Stack &amp; Applied AI" width="100%"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-dark.svg" alt="About Kushal Gupta git log" width="100%"></picture>
 
-### 👨‍🎓 About Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" alt="Tech stack (16 tools)" width="100%"></picture>
 
-- 🎓 I’m currently in my **Final year** of **B.Tech CSE (AIML)** at **UPES, Dehradun**
-- 🤖 I’m deeply interested in **Machine Learning, Deep Learning and Neural Networks**
-- 💻 I have experience in **C, Java, Python, HTML, CSS and ML**
-- 🏏 My hobbies: playing **cricket**, **volleyball** and listening to music
-- 😄 Pronouns: **He/Him**
-- ⚡ Fun fact: **I really love cricket!** 🏏
-- 📫 How to reach me: **kushalgupta20004@gmail.com**
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="GitHub activity stats" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Programming languages breakdown" width="49%"></picture></p>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contribution calendar and streak" width="100%"></picture>
 
-## 🔗 Connect with Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg"><img src="profile/cards/projects-heading-dark.svg" alt="Featured projects" width="100%"></picture>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/kushal-gupta-79112a2b5/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://leetcode.com/u/kushalgupta20004/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" width="45" alt="LeetCode"/>
-  </a>
-</p>
+<p align="center"><a href="https://github.com/Kushalgupta02/AI-HR-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg"><img src="profile/cards/project-0-dark.svg" alt="AI-HR-Agent: Async FastAPI &amp; PostgreSQL recruitment agent with Next.js dashboard for resume shortlisting." width="49%"></picture></a> <a href="https://github.com/Kushalgupta02/Grievsetu"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-dark.svg" alt="Grievsetu: Dual-portal civic grievance platform with 20+ FastAPI endpoints &amp; multimodal ML routing." width="49%"></picture></a></p>
 
----
+<p align="center"><a href="https://github.com/Kushalgupta02/Brain-tumour"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-dark.svg" alt="Brain-tumour: NeuroMap MRI tumor classifier &amp; 5-stage OpenCV segmentation with Grad-CAM overlays." width="49%"></picture></a> <a href="https://github.com/Kushalgupta02/Hospital-Delivery-Robot-PRM"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-dark.svg" alt="Hospital-Delivery-Robot-PRM: MediRoute autonomous hospital robot PRM motion planner with 12.95x multi-query speedup." width="49%"></picture></a></p>
 
-## 🚀 Languages and Tools
+<p align="center"><a href="https://kushalgupta02.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-0-light.svg"><img src="profile/cards/link-0-dark.svg" alt="Portfolio: kushalgupta02.github.io" width="23%"></picture></a> <a href="https://github.com/Kushalgupta02"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img src="profile/cards/link-1-dark.svg" alt="GitHub: @Kushalgupta02" width="23%"></picture></a> <a href="https://www.linkedin.com/in/kushalgupta2114"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img src="profile/cards/link-2-dark.svg" alt="LinkedIn: /in/kushalgupta2114" width="23%"></picture></a> <a href="mailto:kushalgupta20004@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img src="profile/cards/link-3-dark.svg" alt="Email: kushalgupta20004@gmail.com" width="23%"></picture></a></p>
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" alt="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" alt="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="45" alt="MongoDB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45" alt="NodeJS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="45" alt="PyTorch"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="45" alt="scikit-learn"/>
-</p>
-
----
-
-
----
-
-⭐ *Feel free to explore my repositories and connect with me!*
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" alt="git push origin main — Everything up-to-date" width="100%"></picture>

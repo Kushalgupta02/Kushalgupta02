@@ -1,0 +1,131 @@
+{
+  "username": "Kushalgupta02",
+  "headerName": "KUSHAL",
+  "role": "Software Engineer · Backend, Full-Stack & Applied AI",
+  "location": "Dehradun, India",
+  "avatarPath": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "building scalable FastAPI, Next.js & AI systems",
+      "date": "today"
+    },
+    {
+      "message": "shipped NeuroMap MRI tumor explainability via Grad-CAM",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "built MediRoute PRM robot planner with 12.95x speedup",
+      "date": "Oct 2026"
+    },
+    {
+      "message": "interned at IBM building Flask ML & Grad-CAM APIs",
+      "date": "Jul 2026"
+    },
+    {
+      "message": "shipped GrievSetu & AI-HR-Agent full-stack platforms",
+      "date": "Jun 2026"
+    },
+    {
+      "message": "init: B.Tech CSE (AIML) @ UPES · 250+ DSA solved",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "Java", "slug": "java" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "Flask", "slug": "flask" },
+    { "name": "PyTorch", "slug": "pytorch" },
+    { "name": "OpenCV", "slug": "opencv" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "SQLAlchemy", "slug": "sqlalchemy" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Git", "slug": "git" }
+  ],
+  "projects": [
+    {
+      "name": "AI-HR-Agent",
+      "url": "https://github.com/Kushalgupta02/AI-HR-Agent",
+      "description": "Async FastAPI & PostgreSQL recruitment agent with Next.js dashboard for resume shortlisting.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["FastAPI", "PostgreSQL", "Docker"]
+    },
+    {
+      "name": "Grievsetu",
+      "url": "https://github.com/Kushalgupta02/Grievsetu",
+      "description": "Dual-portal civic grievance platform with 20+ FastAPI endpoints & multimodal ML routing.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["FastAPI", "React", "TensorFlow"]
+    },
+    {
+      "name": "Brain-tumour",
+      "url": "https://github.com/Kushalgupta02/Brain-tumour",
+      "description": "NeuroMap MRI tumor classifier & 5-stage OpenCV segmentation with Grad-CAM overlays.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["PyTorch", "OpenCV", "Flask"]
+    },
+    {
+      "name": "Hospital-Delivery-Robot-PRM",
+      "url": "https://github.com/Kushalgupta02/Hospital-Delivery-Robot-PRM",
+      "description": "MediRoute autonomous hospital robot PRM motion planner with 12.95x multi-query speedup.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["PRM", "SciPy", "CoppeliaSim"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "kushalgupta02.github.io",
+      "url": "https://kushalgupta02.github.io",
+      "slug": "globe"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@Kushalgupta02",
+      "url": "https://github.com/Kushalgupta02",
+      "slug": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "/in/kushalgupta2114",
+      "url": "https://www.linkedin.com/in/kushalgupta2114",
+      "slug": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "kushalgupta20004@gmail.com",
+      "url": "mailto:kushalgupta20004@gmail.com",
+      "slug": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "tile": "#F5EAE1",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F1E2DD", "#F6BFB8", "#F08B82", "#E1141A", "#B80E14", "#8E090E", "#5C0508"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "tile": "#1D0F10",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#24100F", "#471014", "#6E1117", "#9C131A", "#CF151D", "#EE363B", "#FF7276"]
+    }
+  }
+}
